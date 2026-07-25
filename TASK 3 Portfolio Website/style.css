@@ -1,0 +1,568 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===========================
+   GENERAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fa;
+    color:#1e293b;
+    line-height:1.6;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+header{
+    background:#0F3040;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.siteNavigator{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+.brandLogo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.navigationLinks{
+    display:flex;
+    list-style:none;
+}
+
+.navigationLinks li{
+    margin-left:25px;
+}
+
+.navigationLinks a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:.3s;
+}
+
+.navigationLinks a:hover{
+    color:#D98E4A;
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+
+.heroSection{
+    width:90%;
+    margin:auto;
+    min-height:90vh;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+}
+
+.heroContent{
+    flex:1;
+}
+
+.heroContent h3{
+    font-size:28px;
+    color:#0F3040;
+}
+
+.heroContent h1{
+    font-size:55px;
+    margin:10px 0;
+}
+
+.heroContent h2{
+    color:#475569;
+    margin-bottom:20px;
+}
+
+.heroContent p{
+    max-width:550px;
+    margin-bottom:30px;
+}
+
+.heroButtons{
+    display:flex;
+    gap:20px;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.primaryButton,
+.secondaryButton{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    padding:12px 28px;
+
+    border-radius:8px;
+
+    transition:.3s;
+
+    font-weight:600;
+}
+
+.primaryButton{
+
+    background:#0F3040;
+
+    color:white;
+}
+
+.primaryButton:hover{
+
+    background:#0A2530;
+
+    transform:translateY(-3px);
+}
+
+.secondaryButton{
+
+    border:2px solid #0F3040;
+
+    color:#0F3040;
+}
+
+.secondaryButton:hover{
+
+    background:#0F3040;
+
+    color:white;
+
+}
+
+/* ===========================
+   HERO IMAGE
+=========================== */
+
+.heroImage{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+}
+
+.heroImage img{
+
+    width:330px;
+
+    height:330px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:6px solid #0F3040;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+}
+
+/* ===========================
+   SECTION
+=========================== */
+
+section{
+
+    width:90%;
+
+    margin:90px auto;
+
+}
+
+.sectionTitle{
+
+    text-align:center;
+
+    font-size:38px;
+
+    margin-bottom:35px;
+
+    color:#0F3040;
+
+}
+
+.sectionText{
+
+    text-align:center;
+
+    max-width:850px;
+
+    margin:auto;
+
+    font-size:18px;
+
+}
+
+/* ===========================
+   SKILLS
+=========================== */
+
+.skillGrid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+}
+
+.skillCard{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:12px;
+
+    text-align:center;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+}
+
+.skillCard:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.skillCard i{
+
+    font-size:45px;
+
+    color:#0F3040;
+
+    margin-bottom:15px;
+
+}
+
+/* ===========================
+   PROJECTS
+=========================== */
+
+.projectGrid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+}
+
+.projectCard{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:12px;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.12);
+
+    transition:.3s;
+
+}
+
+.projectCard:hover{
+
+    transform:scale(1.03);
+
+}
+
+.projectCard h3{
+
+    color:#0F3040;
+
+    margin-bottom:15px;
+
+}
+
+/* ===========================
+   RESUME
+=========================== */
+
+#resume{
+
+    text-align:center;
+
+}
+
+#resume p{
+
+    margin-bottom:25px;
+
+}
+
+/* ===========================
+   CONTACT
+=========================== */
+
+form{
+
+    max-width:650px;
+
+    margin:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+form input,
+form textarea{
+
+    margin-bottom:18px;
+
+    padding:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+}
+
+form button{
+
+    border:none;
+
+    cursor:pointer;
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    background:#081D26;
+
+    color:white;
+
+    text-align:center;
+
+    padding:35px;
+
+}
+
+.socialIcons{
+
+    margin-bottom:18px;
+
+}
+
+.socialIcons a{
+
+    color:white;
+
+    font-size:26px;
+
+    margin:0 12px;
+
+    transition:.3s;
+
+}
+
+.socialIcons a:hover{
+
+    color:#D98E4A;
+
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+@media(max-width:900px){
+
+.heroSection{
+
+    flex-direction:column-reverse;
+
+    text-align:center;
+
+    padding-top:40px;
+
+}
+
+.heroButtons{
+
+    justify-content:center;
+
+}
+
+.heroContent h1{
+
+    font-size:42px;
+
+}
+
+.heroImage img{
+
+    width:260px;
+
+    height:260px;
+
+}
+
+.navigationLinks{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+.navigationLinks li{
+
+    margin:10px;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.heroContent h1{
+
+    font-size:34px;
+
+}
+
+.heroContent h3{
+
+    font-size:22px;
+
+}
+
+.sectionTitle{
+
+    font-size:30px;
+
+}
+
+.primaryButton,
+.secondaryButton{
+
+    padding:10px 18px;
+
+    font-size:14px;
+
+}
+
+}
+/* ======================
+ACTIVE NAVIGATION
+====================== */
+
+.activeLink{
+
+    color:#D98E4A !important;
+
+    font-weight:bold;
+
+}
+
+/* ======================
+SCROLL TO TOP BUTTON
+====================== */
+
+#goTop{
+
+    position:fixed;
+
+    right:20px;
+
+    bottom:20px;
+
+    width:50px;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#0F3040;
+
+    color:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    display:none;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+
+    transition:.3s;
+
+}
+
+#goTop:hover{
+
+    background:#0A2530;
+
+}
+
+/* =====================
+FADE ANIMATION
+====================== */
+
+.hiddenElement{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    transition:all .8s ease;
+
+}
+
+.showElement{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}

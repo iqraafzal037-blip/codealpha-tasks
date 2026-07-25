@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1 class="heading">My Image Gallery</h1>
+
+    <div class="galleryBox">
+
+        <img src="photo1.jpg" class="galleryImage">
+        <img src="photo2.jpg" class="galleryImage">
+        <img src="photo3.jpg" class="galleryImage">
+        <img src="photo4.jpg" class="galleryImage">
+        <img src="photo5.jpg" class="galleryImage">
+        <img src="photo6.jpg" class="galleryImage">
+
+    </div>
+
+    <!-- Lightbox -->
+
+    <div id="popupWindow">
+
+        <span id="closeBtn">&times;</span>
+
+        <button id="backBtn">&#10094;</button>
+
+        <img id="displayPhoto">
+
+        <button id="forwardBtn">&#10095;</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
